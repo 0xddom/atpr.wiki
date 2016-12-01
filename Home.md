@@ -1,1 +1,13 @@
 Welcome to the atpr wiki!
+
+AtPr is a NLP recognision tool that have interoparbility plugin for autopsy.
+
+AtPr is a console tool that can extract entities (such as nouns,organizations,persons,...) from a pdf,docx,... files and match it with a word dictionary based on a selected topic (such as weapons,drugs, or whatever you want). 
+
+AtPr core is writen in C# using Mono so can run in Window,Linux or Mac.
+
+AtPr interop Autopsy plugin is writen in Python.
+
+If you want to use AtPr you should download Stanford NLP library from here:
+
+https://www.dropbox.com/s/103t3z1tiiquizq/Standford.tar.gz?dl=0
