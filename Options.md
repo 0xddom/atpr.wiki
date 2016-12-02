@@ -2,7 +2,17 @@ This tool has three different running modes.
 
 ##Entity extractor
 
-This mode extracts all the entities within a file or a directory. The output is an XML file that contains
+This mode extracts all the entities within a file or a directory. The output is an XML file that contains all the entities within its context and classified in 4 different classes.
+
+* Location
+
+_<wi num="1" entity="PERS">José</wi>_
+
+* Person
+
+_<wi num="1" entity="PERS">José</wi>_
+
+4 class:	Location, Person, Organization, Misc
 
 ##Dictionary generator
 
