@@ -8,4 +8,10 @@ Autopsy module for finding text files with following extensions:
 * pdf
 * txt
 
+[![autopsyFileTextSearch.png](https://s14.postimg.org/ml0xny6sx/autopsy_File_Text_Search.png)](https://postimg.org/image/aj5jtsxkd/)
+
+After launch te plugin you can see the result files in Interesting Items menu. 
+[![textFiles.png](https://s18.postimg.org/skzm7ij3d/text_Files.png)](https://postimg.org/image/56rmvl15x/)
+
+A folder called TextFiles located in the ModuleOutput folder of your case will be generated. This folder contains all the documents identified in the evidence. 
 
