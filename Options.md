@@ -6,11 +6,11 @@ This mode extracts all the entities within a file or a directory. The output is 
 
 * Location
 
-_<wi num="1" entity="PERS">José</wi>_
+_`<wi num="2" entity="LUG">Africa</wi>`_
 
 * Person
 
-_<wi num="1" entity="PERS">José</wi>_
+_`<wi num="1" entity="PERS">José</wi>`_
 
 4 class:	Location, Person, Organization, Misc
 
