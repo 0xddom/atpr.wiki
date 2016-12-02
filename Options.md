@@ -1,6 +1,6 @@
 This tool has three different running modes. All the modes require the path where the file/s to analyze will be found (-p path). It can be a file or a directory.
 
-##Entity extractor (-c 1)
+##Entity extractor (-c entities)
 
 This mode extracts all the entities within a file or a directory. The output is an XML file that contains all the entities within its context classified in 4 different classes.
 
@@ -22,7 +22,7 @@ _`<wi num="8" entity="O">mínima</wi>`_
 
 This output could contain repeat words.
 
-##Wordlist generator (-c 2)
+##Wordlist generator (-c dictionary)
 
 This mode can generate a wordlist with the words extracted before. The output is a CSV file with one word per line and it correspondent entity class.
 
@@ -36,7 +36,7 @@ This mode can generate a wordlist with the words extracted before. The output is
 
 This output quits all repeat words.
 
-##Wordlist checker (-c 3)
+##Wordlist checker (-c match)
 
 The last mode allows as to show the extracted entities within each document and locate if one of those entities are part of a wordlist.
 
