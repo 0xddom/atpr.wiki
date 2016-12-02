@@ -12,7 +12,13 @@ _`<wi num="2" entity="LUG">Africa</wi>`_
 
 _`<wi num="1" entity="PERS">José</wi>`_
 
-4 class:	Location, Person, Organization, Misc
+* Organization
+
+_`<wi num="12" entity="ORG">Cutsrernieda</wi>`_
+
+* Misc
+
+_`<wi num="1" entity="PERS">José</wi>`_
 
 ##Dictionary generator
 
