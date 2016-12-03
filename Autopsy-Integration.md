@@ -8,7 +8,12 @@ The first step is copying our plugins, located in the folder _autopsyModules_, i
 
 Simply copy and paste the two folders of _autopsyModules_ inside _python_modules_
 
-## Text Files Finder
+##STANFORD_HOME
+You must add STANFORD_HOME variable to the path. STANFORD_HOME is the folder where the Stanford libraries are. 
+
+[![stanford_home.png](https://s12.postimg.org/uivuqcbod/stanford_home.png)](https://postimg.org/image/abiey1e6x/)
+
+## Text Files Finder Module
 
 Autopsy module for finding text files with following extensions:
 * doc
@@ -24,10 +29,23 @@ After launch te plugin you can see the result files in Interesting Items menu.
 
 A folder called TextFiles located in the ModuleOutput folder of your case will be generated. This folder contains all the documents identified in the evidence. 
 
+## Adding wordlists
 
-### ATPR 
+For the ATPR module, adding some wordlists is needed. You must have a folder called _dicts_ inside the ATPR module folder.
 
-##STANFORD_HOME
-You must add STANFORD_HOME variable to the path. STANFORD_HOME is the dir where you have the Stanford libraries for NLP. 
+[![dicts.png](https://s17.postimg.org/k4gbp0mcf/dicts.png)](https://postimg.org/image/mls2wa68r/)
 
-[![stanford_home.png](https://s12.postimg.org/uivuqcbod/stanford_home.png)](https://postimg.org/image/abiey1e6x/)
+## ATPR exe
+
+The project must be compiled in order to run the plugins. Check [Readme](https://github.com/KuroAku/atpr) to know how to compile it.
+
+Then you must put the compiled folder, renamed to _atpr_exe_, inside the plugin folder.
+
+[![atpr.png](https://s11.postimg.org/ggigxafub/atpr.png)](https://postimg.org/image/5gx9lopf3/)
+
+## ATPR Module
+
+This plugin analyzes the files extracted with the previous module. It gets the entities of the documents and tries to match each one with a set of wordlists.
+
+
+
