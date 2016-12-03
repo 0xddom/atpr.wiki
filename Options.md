@@ -42,11 +42,25 @@ The last mode allows as to show the extracted entities within each document and 
 
 The output is a CSV file with the following format:
 
-TODO
+_`/home/juan/Hackaton/documents/1.pdf;Quijote;1;ORG;/home/juan/Hackaton/dict/quijote.dict`_
+_`/home/juan/Hackaton/documents/1.pdf;Mancha2;1;OTROS;/home/juan/Hackaton/dict/quijote.dict`_
+_`/home/juan/Hackaton/documents/1.pdf;Quijana;1;ORG;/home/juan/Hackaton/dict/quijote.dict`_
 
 _`INPUTFILE;ENTITY;N_OCURRENCES;WORDLIST`_
 
 An extra file with the wordlist is needed to run this option (-d wordlist).
+
+##Parser (-c parse)
+
+Parse text and show s-expression with the sentences (where entities appear) analysed.
+
+Output example of the s-expression:
+
+_`(ROOT (sentence (grup.verb (vmii000 estaba) (sp (prep (sp000 con)) (sn (grup.nom (np00000 Bernardo))) (prep (sp000 del)))) (S (participi (aq0000 Carpio)))))`_
+
+The output is a CSV file with the following format:
+
+TODO
 
 ##Output (-o output)
 
