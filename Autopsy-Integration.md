@@ -47,5 +47,5 @@ Then you must put the compiled folder, renamed to _atpr_exe_, inside the plugin 
 
 This plugin analyzes the files extracted with the previous module. It gets the entities of the documents and tries to match each one with a set of wordlists.
 
-
+[![autopsy.png](https://s13.postimg.org/6yzrhplev/autopsy.png)](https://postimg.org/image/jdmji1cwz/)
 
