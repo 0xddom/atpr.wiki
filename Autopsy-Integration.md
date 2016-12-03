@@ -1,4 +1,12 @@
-The Autopsy integration is made by using two plugins. One of the plugins is focus in find text files and the other one is used in the analysis of this files. 
+The Autopsy integration is made by using two plugins. One of the plugins focus in find text files and the other one is used in the analysis of this files. 
+
+## Copy plugin files
+
+The first step is copying our plugins, located in the folder _autopsyModules_, inside the autopsy plugins folder. You can access to this folder clicking on _Tools > Python plugins_.
+
+[![plugins.png](https://s17.postimg.org/m5ecubd8f/plugins1.png)](https://postimg.org/image/xuicia46z/)
+
+Simply copy and paste the two folders of _autopsyModules_ inside _python_modules_
 
 ## Text Files Finder
 
