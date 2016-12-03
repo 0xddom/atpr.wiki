@@ -3,7 +3,7 @@
 No, it doesn't. The tool works offline for preserve the evidence in a forensic process.
 
 
-###Technology used?
+###Which technologies are used?
 
   - [x] C#
   - [x] Jython
